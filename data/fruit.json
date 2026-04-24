@@ -1,0 +1,13 @@
+[
+  {
+    "id":1,
+    "name":"apple",
+    "color":"green"
+  }, 
+
+  {
+    "id":2 ,
+    "name":"banana",
+    "color":"yellow"
+  }
+]
